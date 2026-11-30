@@ -6,5 +6,7 @@ package dev.xylonity.bonsai.robots.common.entity.ability;
 public enum AbilityAnimationPhase {
     AIM,
     ACTIVATE,
-    AIM_OFF
+    AIM_OFF,
+    RELEASE,
+    FIRE
 }
